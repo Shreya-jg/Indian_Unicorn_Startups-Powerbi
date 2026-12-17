@@ -5,6 +5,12 @@ Built in **Power BI** using Power Query (`M`) for automated ETL, a normalized st
 
 ---
 
+## 🎬 Interactive Dashboard Demo
+
+![Interactive Power BI Demo](GIF-demo.gif)
+
+---
+
 ## 🎯 Project Scope & Analytical Objectives
 
 This end-to-end Business Intelligence case study analyzes India's unicorn startup ecosystem (`2011–2022`) to answer four core market-intelligence questions:
