@@ -30,6 +30,25 @@ This end-to-end Business Intelligence case study analyzes India's unicorn startu
 
 ---
 
+## 📸 Dashboard Preview
+
+### 1. Executive Home Page
+![Executive Home Page](01_Home_Page.png)
+
+### 2. Market Overview
+![Market Overview](02_Market_Overview.png)
+
+### 3. Valuation Growth Analysis
+![Valuation Growth Analysis](03_Valuation_Growth.png)
+
+### 4. Geography & Sector Analysis
+![Geography and Sector Analysis](04_Geography_Sector.png)
+
+### 5. Investor Analysis
+![Investor Analysis](05_Investor_Analysis.png)
+
+---
+
 ## Data Engineering & Modeling Architecture
 
 ### 1. Automated ETL Pipeline (Power Query / `M`)
