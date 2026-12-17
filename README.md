@@ -84,13 +84,6 @@ Other key DAX patterns implemented:
 
 ---
 
-## ⚠️ Dataset Notes & Caveats
-
-* **Temporal Scope:** Represents a historical snapshot of India's unicorn ecosystem from **September 2011 through September 2022**.
-* **Public & Acquired Entities:** Companies marked with `^` or `*` in the source CSV include publicly listed firms (e.g., Zomato, PayTM, Nykaa) and acquired entities
-                                  (e.g., Blinkit at `$0.568B` post-Zomato acquisition, explaining the single `<$1B` valuation band entry).
-
----
 
 ## 🚀 How to Use
 
