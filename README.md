@@ -30,7 +30,7 @@ This end-to-end Business Intelligence case study analyzes India's unicorn startu
 
 ---
 
-## 📸 Dashboard Preview
+## Dashboard Preview
 
 ### 1. Executive Home Page
 ![Executive Home Page](01_Home_Page.png)
